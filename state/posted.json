@@ -14,7 +14,8 @@
     "5FLU3SKG",
     "9CAK6VQU",
     "CR86R3YS",
-    "A4RH4Y87"
+    "A4RH4Y87",
+    "EKR7JVDY"
   ],
   "history": [
     {
@@ -141,6 +142,15 @@
       "doi": "10.1075/ssol.00016.alb",
       "targets": {
         "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n27hpm62ah2w"
+      }
+    },
+    {
+      "cycle": 1,
+      "key": "EKR7JVDY",
+      "title": "Effects of loss and trauma on sublime disquietude during literary reading",
+      "doi": "10.1075/ssol.3.2.05kui",
+      "targets": {
+        "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n2hb4mehhb2b"
       }
     }
   ]
