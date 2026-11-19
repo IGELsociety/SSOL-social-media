@@ -15,7 +15,8 @@
     "9CAK6VQU",
     "CR86R3YS",
     "A4RH4Y87",
-    "EKR7JVDY"
+    "EKR7JVDY",
+    "BEY425SZ"
   ],
   "history": [
     {
@@ -151,6 +152,15 @@
       "doi": "10.1075/ssol.3.2.05kui",
       "targets": {
         "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n2hb4mehhb2b"
+      }
+    },
+    {
+      "cycle": 1,
+      "key": "BEY425SZ",
+      "title": "Graphing Jane Austen: Agonistic structure in British novels of the nineteenth century",
+      "doi": "10.1075/ssol.2.1.01car",
+      "targets": {
+        "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n2oo2p7v3n2e"
       }
     }
   ]
