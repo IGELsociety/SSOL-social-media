@@ -16,7 +16,8 @@
     "CR86R3YS",
     "A4RH4Y87",
     "EKR7JVDY",
-    "BEY425SZ"
+    "BEY425SZ",
+    "RLP5H298"
   ],
   "history": [
     {
@@ -161,6 +162,15 @@
       "doi": "10.1075/ssol.2.1.01car",
       "targets": {
         "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n2oo2p7v3n2e"
+      }
+    },
+    {
+      "cycle": 1,
+      "key": "RLP5H298",
+      "title": "Style in nineteenth century fiction: A Multi-Dimensional analysis",
+      "doi": "10.1075/ssol.2.2.01egb",
+      "targets": {
+        "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n2w3pbl4kz2d"
       }
     }
   ]
