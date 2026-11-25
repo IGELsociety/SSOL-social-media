@@ -17,7 +17,8 @@
     "A4RH4Y87",
     "EKR7JVDY",
     "BEY425SZ",
-    "RLP5H298"
+    "RLP5H298",
+    "B6XTSV8R"
   ],
   "history": [
     {
@@ -171,6 +172,15 @@
       "doi": "10.1075/ssol.2.2.01egb",
       "targets": {
         "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n2w3pbl4kz2d"
+      }
+    },
+    {
+      "cycle": 1,
+      "key": "B6XTSV8R",
+      "title": "Historical introduction to the special issue on literariness",
+      "doi": "10.1075/ssol.00005.sal",
+      "targets": {
+        "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n35u2c6cpq2v"
       }
     }
   ]
