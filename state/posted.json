@@ -19,7 +19,8 @@
     "BEY425SZ",
     "RLP5H298",
     "B6XTSV8R",
-    "J67K2XJR"
+    "J67K2XJR",
+    "RDH3XXIB"
   ],
   "history": [
     {
@@ -191,6 +192,15 @@
       "doi": "10.1075/ssol.2.2.06wha",
       "targets": {
         "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n3f7yhmx7v26"
+      }
+    },
+    {
+      "cycle": 1,
+      "key": "RDH3XXIB",
+      "title": "Sound-meaning relations in Japanese Tanka: Formant dispersion of vowels is associated with dominance and activity",
+      "doi": "10.1075/ssol.21006.aur",
+      "targets": {
+        "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n3o5x5bad32t"
       }
     }
   ]
