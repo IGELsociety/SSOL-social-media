@@ -20,7 +20,8 @@
     "RLP5H298",
     "B6XTSV8R",
     "J67K2XJR",
-    "RDH3XXIB"
+    "RDH3XXIB",
+    "KIGRBWRK"
   ],
   "history": [
     {
@@ -201,6 +202,15 @@
       "doi": "10.1075/ssol.21006.aur",
       "targets": {
         "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n3o5x5bad32t"
+      }
+    },
+    {
+      "cycle": 1,
+      "key": "KIGRBWRK",
+      "title": "Some experimental evidence for sound–emotion interaction",
+      "doi": "10.1075/ssol.19002.gaf",
+      "targets": {
+        "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n3ue37zw7g2z"
       }
     }
   ]
