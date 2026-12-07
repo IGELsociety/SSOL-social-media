@@ -21,7 +21,8 @@
     "B6XTSV8R",
     "J67K2XJR",
     "RDH3XXIB",
-    "KIGRBWRK"
+    "KIGRBWRK",
+    "3EPTA3CU"
   ],
   "history": [
     {
@@ -211,6 +212,15 @@
       "doi": "10.1075/ssol.19002.gaf",
       "targets": {
         "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n3ue37zw7g2z"
+      }
+    },
+    {
+      "cycle": 1,
+      "key": "3EPTA3CU",
+      "title": "Exploring the dimensional relationships of story world absorption: A commentary on the role of attention during absorbed reading",
+      "doi": "10.1075/ssol.20004.kui",
+      "targets": {
+        "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n44fpth3gd23"
       }
     }
   ]
