@@ -22,7 +22,8 @@
     "J67K2XJR",
     "RDH3XXIB",
     "KIGRBWRK",
-    "3EPTA3CU"
+    "3EPTA3CU",
+    "CLJ8ZI4C"
   ],
   "history": [
     {
@@ -221,6 +222,15 @@
       "doi": "10.1075/ssol.20004.kui",
       "targets": {
         "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n44fpth3gd23"
+      }
+    },
+    {
+      "cycle": 1,
+      "key": "CLJ8ZI4C",
+      "title": "Disciplinary integration: The hallmark of the Scientific Study of Literature",
+      "doi": "10.1075/ssol.00011.edi",
+      "targets": {
+        "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n4edt6w74b23"
       }
     }
   ]
