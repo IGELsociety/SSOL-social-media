@@ -23,7 +23,8 @@
     "RDH3XXIB",
     "KIGRBWRK",
     "3EPTA3CU",
-    "CLJ8ZI4C"
+    "CLJ8ZI4C",
+    "4ZSHBNFN"
   ],
   "history": [
     {
@@ -231,6 +232,15 @@
       "doi": "10.1075/ssol.00011.edi",
       "targets": {
         "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n4edt6w74b23"
+      }
+    },
+    {
+      "cycle": 1,
+      "key": "4ZSHBNFN",
+      "title": "Approaching text genre: How contextualized experience shapes task-specific performance",
+      "doi": "10.1075/ssol.19020.mil",
+      "targets": {
+        "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n4lpcxhgb42k"
       }
     }
   ]
