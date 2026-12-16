@@ -24,7 +24,8 @@
     "KIGRBWRK",
     "3EPTA3CU",
     "CLJ8ZI4C",
-    "4ZSHBNFN"
+    "4ZSHBNFN",
+    "DS6FWG42"
   ],
   "history": [
     {
@@ -241,6 +242,15 @@
       "doi": "10.1075/ssol.19020.mil",
       "targets": {
         "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n4lpcxhgb42k"
+      }
+    },
+    {
+      "cycle": 1,
+      "key": "DS6FWG42",
+      "title": "How literary can literariness be? Methodological problems in the study of foregrounding",
+      "doi": "10.1075/ssol.5.2.06sal",
+      "targets": {
+        "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n4sou72fs22p"
       }
     }
   ]
