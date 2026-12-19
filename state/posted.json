@@ -25,7 +25,8 @@
     "3EPTA3CU",
     "CLJ8ZI4C",
     "4ZSHBNFN",
-    "DS6FWG42"
+    "DS6FWG42",
+    "VQLY3XES"
   ],
   "history": [
     {
@@ -251,6 +252,15 @@
       "doi": "10.1075/ssol.5.2.06sal",
       "targets": {
         "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n4sou72fs22p"
+      }
+    },
+    {
+      "cycle": 1,
+      "key": "VQLY3XES",
+      "title": "Fact or fiction?: Clarifying the relationship between reading and the improvement of social skills",
+      "doi": "10.1075/ssol.20007.chl",
+      "targets": {
+        "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n4zrcrlwan24"
       }
     }
   ]
