@@ -27,7 +27,8 @@
     "4ZSHBNFN",
     "DS6FWG42",
     "VQLY3XES",
-    "QYMDQBM5"
+    "QYMDQBM5",
+    "HRQT58N3"
   ],
   "history": [
     {
@@ -271,6 +272,15 @@
       "doi": "10.1075/ssol.00017.edi",
       "targets": {
         "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n5bic2qsbk2z"
+      }
+    },
+    {
+      "cycle": 1,
+      "key": "HRQT58N3",
+      "title": "Judging a book by its cover",
+      "doi": "10.1075/ssol.5.1.02dix",
+      "targets": {
+        "bluesky": "at://did:plc:um2mitovy7mlvujejni2syo3/app.bsky.feed.post/3n5iz2nb5up2m"
       }
     }
   ]
